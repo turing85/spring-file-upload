@@ -13,7 +13,7 @@
 		<!-- Plugin versions -->
 		<clean-plugin.version>3.5.0</clean-plugin.version>
 		<compiler-plugin.version>3.16.0</compiler-plugin.version>
-		<dependency-check-maven.version>13.0.0</dependency-check-maven.version>
+		<dependency-check-maven.version>13.1.0</dependency-check-maven.version>
 		<formatter-maven-plugin.version>2.29.0</formatter-maven-plugin.version>
 		<impsort-maven-plugin.version>1.13.0</impsort-maven-plugin.version>
 		<install-plugin.version>3.2.0</install-plugin.version>
